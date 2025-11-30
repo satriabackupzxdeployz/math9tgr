@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Kenangan Eskul Matematika</title>
+    <!-- Memuat Tailwind CSS untuk styling modern dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Warna latar belakang lembut */
+        }
+        .header-bg {
+            background-color: #0b2545; /* Biru tua khas matematika/akademik */
+        }
+        .gallery-card {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            /* Menghilangkan cursor: pointer karena foto tidak lagi bisa diklik */
+            border-radius: 0.75rem; /* Sudut membulat */
+            overflow: hidden;
+        }
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(11, 37, 69, 0.2);
+        }
+        /* Style untuk modal (pop-up) dihilangkan */
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="header-bg text-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold tracking-tight">
+                📐 Kenangan Eskul Matematika
+            </h1>
+            <nav>
+                <a href="#galeri" class="text-sm font-medium hover:text-indigo-300 transition duration-150">Galeri Foto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bagian Utama / Galeri -->
+    <main id="galeri" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h2 class="text-4xl font-extrabold text-gray-800 mb-8 text-center">Momen-Momen Tak Terlupakan</h2>
+        <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+            Jelajahi kembali keseruan saat belajar, berkompetisi, dan membangun persahabatan di Ekstrakurikuler Matematika!
+        </p>
+
+        <!-- Grid Galeri Foto (3 kolom di desktop, 2 di tablet, 1 di mobile) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- FOTO 1: Sesi Belajar Kelompok -->
+            <!-- Menghilangkan onclick, modal tidak akan muncul lagi -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251130-WA0191.jpg" alt="Sesi Belajar Kelompok" class="w-full h-48 object-cover rounded-t-lg" style="width: 3987px; transform: translate(0px, 2.5px);">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Belajar Bareng</h3>
+                    <p class="text-sm text-gray-500" style="">Persiapan OSP/OSN DAN LOMBA LAIN NYA</p>
+                </div>
+            </div>
+
+            <!-- FOTO 2: Pemenang Kompetisi -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251127-WA0035.jpg" alt="Tim Pemenang Kompetisi" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900" style="">BELAJAR</h3>
+                    <p class="text-sm text-gray-500">Piala dan Senyum Kemenangan</p>
+                </div>
+            </div>
+
+            <!-- FOTO 3: Field Trip ke Museum Sains -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251128-WA0125.jpg" alt="Field Trip ke Museum Sains" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Eksplorasi Sains</h3>
+                    <p class="text-sm text-gray-500">Kunjungan ke Museum</p>
+                </div>
+            </div>
+
+            <!-- FOTO 4: Sesi Santai / Games Matematika -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251120-WA0070.jpg" alt="Games Matematika" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Fun Math</h3>
+                    <p class="text-sm text-gray-500">Puzzle dan Permainan Logika</p>
+                </div>
+            </div>
+
+            <!-- FOTO 5: Pembimbing dan Anggota Eskul -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251127-WA0038.jpg" alt="Pembimbing dan Anggota Eskul" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Bersama Pembimbing</h3>
+                    <p class="text-sm text-gray-500">Guru dan Murid Teladan</p>
+                </div>
+            </div>
+
+            <!-- FOTO 6: Coretan di Papan Tulis -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251113-WA0069(1).jpg" alt="Papan Penuh Rumus" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Jejak Pemikiran</h3>
+                    <p class="text-sm text-gray-500">Papan Tulis Penuh Corentan</p>
+                </div>
+            </div>
+            
+            <!-- FOTO 7 (Tambahan): Merayakan Ulang Tahun Anggota -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251120-WA0079.jpg" alt="Ulang Tahun Anggota" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900" style="">FOTO GEN 3</h3>
+                    <p class="text-sm text-gray-500" style="">GEN 3</p>
+                </div>
+            </div>
+
+            <!-- FOTO 8 (Tambahan): Presentasi Proyek Matematika -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251130-WA0193.jpg" alt="Presentasi Proyek Matematika" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Proyek Inovasi</h3>
+                    <p class="text-sm text-gray-500">Presentasi Aplikasi Nyata</p>
+                </div>
+            </div>
+
+            <!-- FOTO 9 (Tambahan): Anggota Eskul saat Try Out -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251113-WA0091.jpg" alt="Sesi Try Out" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Latihan Keras</h3>
+                    <p class="text-sm text-gray-500">Simulasi Ujian Olimpiade</p>
+                </div>
+            </div>
+
+            <!-- FOTO 10 (Tambahan): Foto Selfie Kelompok -->
+            <div class="gallery-card bg-white">
+                <img src="https://ik.imagekit.io/xpyzbwwzbf/IMG-20251120-WA0076.jpg" alt="Foto Selfie Kelompok" class="w-full h-48 object-cover rounded-t-lg" style="">
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-900">Kekompakan Tim</h3>
+                    <p class="text-sm text-gray-500">Selfie Akhir Sesi</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="header-bg text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center">
+            <p class="text-sm">© 2024 Kenangan Eskul Matematika. Dibuat dengan semangat dan angka. 🔢</p>
+        </div>
+    </footer>
+
+    <!-- Bagian Modal (Pop-up) dan JavaScript telah dihapus sepenuhnya -->
+
+
+</body></html>
